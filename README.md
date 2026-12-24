@@ -1,1 +1,1 @@
-![切片效果](./slicing result.png)
+![切片效果](./slicing%20result.png)
